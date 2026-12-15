@@ -39,7 +39,7 @@ repositories {
 }
 
 dependencies {
-    implementation platform("org.springframework.boot:spring-boot-dependencies:4.1.2")
+    implementation platform("org.springframework.boot:spring-boot-dependencies:4.2.0")
 
     implementation 'tools.jackson.core:jackson-databind'
     implementation 'org.slf4j:slf4j-api'
